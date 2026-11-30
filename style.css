@@ -8,3 +8,6 @@ h3 { font-size: 1rem; margin-bottom: 0.25em; }
 a { color: var(--accent); }
 .date { color: var(--muted); font-size: 0.9rem; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+figure.shots { margin: 1em 0; display: flex; flex-wrap: wrap; gap: 12px; }
+figure.shots img { width: calc(50% - 6px); max-width: 300px; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+figure.shots figcaption { width: 100%; color: var(--muted); font-size: 0.9rem; }
