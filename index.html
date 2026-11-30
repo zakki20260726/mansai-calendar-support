@@ -4,13 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>まんさいカレンダー サポート / Mansai Calendar Support</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="icon" href="images/zv-mark.svg" type="image/svg+xml">
 </head>
 <body>
+<header class="vbar"><span class="logo"><img src="images/zv-mark.svg" alt="">ZakkiVillage</span><span>アプリのサポート</span></header>
 <main>
+<div class="hero"><img class="appicon" src="images/icon.png" alt="">
 <h1>まんさいカレンダー サポート</h1>
-<p>1か月の予定をまとめて見渡せる、iPhone用の月表示カレンダーです。iPhoneの「カレンダー」に入っている予定を読み込みます。</p>
-
+<p>1か月の予定をまとめて見渡せる、iPhone用の月表示カレンダーです。iPhoneの「カレンダー」に入っている予定を読み込みます。</p></div>
+<nav class="toc" aria-label="目次"><a href="#use">使い方</a><a href="#year">1年表示とパターンの使い方</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<section class="sec" id="use">
 <h2>使い方</h2>
 <ol>
 <li>はじめて開くとき、カレンダーへのアクセスを求められます。「フルアクセス」を選んでください。</li>
@@ -20,8 +24,9 @@
 <li>1年表示とパターンの使い方は、<a href="#year">下の説明</a>をご覧ください。</li>
 <li>ホーム画面を長押しして「+」を押し、「まんさいカレンダー」から、小・中・大のウィジェットを置けます。</li>
 </ol>
-
-<h2 id="year">1年表示とパターンの使い方</h2>
+</section>
+<section class="sec" id="year">
+<h2>1年表示とパターンの使い方</h2>
 <p>12か月を1画面で見渡せる画面です。シフト・出張・旅行など、決めた条件に合う日を色や太字で塗り分けられます。</p>
 <figure class="shots">
 <img src="images/year.jpg" width="300" alt="1年表示の画面。パターン「ANA」で、L・R・H の予定がある日が緑・黄・赤に塗られている">
@@ -61,7 +66,8 @@
 <li><strong>見た目</strong>：文字色・背景色・太字・下線・斜体を選べます。下の「見本」で、どう見えるかを確かめられます。</li>
 </ul>
 <p>使い方の例：シフトの種類ごとに予定名を「早番」「遅番」「休み」と付けておき、それぞれをルールにすると、1年のシフトが色でひと目で分かります。</p>
-
+</section>
+<section class="sec" id="faq">
 <h2>よくある質問</h2>
 <h3>Googleカレンダーの予定が出ません</h3>
 <p>iPhoneの「設定」→「カレンダー」→「アカウント」で、Googleアカウントを追加し、「カレンダー」をオンにしてください。共有されたカレンダーは、Google側の同期設定(calendar.google.com/calendar/syncselect)でチェックを入れる必要があります。</p>
@@ -71,16 +77,18 @@
 <p>アプリを一度開いて、カレンダーへのアクセスを許可してください。</p>
 <h3>予定はどこかに送信されますか?</h3>
 <p>送信しません。すべてiPhoneの中で処理します。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
-
+</section>
+<section class="sec contact" id="contact">
 <h2>お問い合わせ</h2>
 <p>不具合やご要望は、こちらへお寄せください: <a href="mailto:zakkivillage.support@gmail.com">zakkivillage.support@gmail.com</a></p>
-
+</section>
 <hr>
-
 <div lang="en">
+<div class="hero"><img class="appicon" src="images/icon.png" alt="">
 <h1>Mansai Calendar Support</h1>
-<p>A month-view calendar for iPhone that shows a whole month of events at once. It reads the events already in your iPhone's Calendar.</p>
-
+<p>A month-view calendar for iPhone that shows a whole month of events at once. It reads the events already in your iPhone's Calendar.</p></div>
+<nav class="toc" aria-label="Contents"><a href="#use-en">How to use</a><a href="#year-en">Year view and patterns</a><a href="#faq-en">FAQ</a><a href="#contact-en">Contact</a></nav>
+<section class="sec" id="use-en">
 <h2>How to use</h2>
 <ol>
 <li>On first launch, the app asks for access to your calendars. Please choose "Full Access".</li>
@@ -90,8 +98,9 @@
 <li>For the Year view and patterns, see <a href="#year-en">below</a>.</li>
 <li>Touch and hold the Home Screen, tap "+", and choose Mansai Calendar to add a small, medium or large widget.</li>
 </ol>
-
-<h2 id="year-en">Year view and patterns</h2>
+</section>
+<section class="sec" id="year-en">
+<h2>Year view and patterns</h2>
 <p>The Year view shows all 12 months on one screen, and colors the days that match the rules you set — shifts, business trips, holidays and so on.</p>
 <figure class="shots">
 <img src="images/year.jpg" width="300" alt="Year view with the ANA pattern: days with L, R and H events are colored green, yellow and red">
@@ -106,7 +115,8 @@
 <li>Rules apply <strong>from the top</strong>: if two rules match the same day, the upper rule's style wins. Use "Edit" to reorder.</li>
 <li><strong>Each rule</strong> combines conditions — a calendar, words in the event title, and days of the week — with "All conditions" or "Any condition". With "All conditions", a calendar and a "Title contains" condition must be met by the same event. Then choose the text color, background color, bold, underline or italic, and check the Preview.</li>
 </ol>
-
+</section>
+<section class="sec" id="faq-en">
 <h2>FAQ</h2>
 <h3>Google Calendar events do not appear</h3>
 <p>Add your Google account in iPhone Settings &gt; Calendar &gt; Accounts and turn Calendars on. Shared calendars must also be ticked in Google's sync settings (calendar.google.com/calendar/syncselect).</p>
@@ -116,10 +126,13 @@
 <p>Open the app once and allow calendar access.</p>
 <h3>Are my events sent anywhere?</h3>
 <p>No. Everything is processed on your iPhone. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
-
+</section>
+<section class="sec contact" id="contact-en">
 <h2>Contact</h2>
 <p>For bug reports or requests: <a href="mailto:zakkivillage.support@gmail.com">zakkivillage.support@gmail.com</a></p>
+</section>
 </div>
 </main>
+<footer class="village"><p class="vt">ZakkiVillage のほかのアプリ</p><ul><li><a href="/dotknit-support/"><img src="/dotknit-support/images/icon.png" alt=""><span><b>ドット編み図メーカー</b><small>画像からドット編み図をつくる</small></span></a></li><li><a href="/shotstitch-support/"><img src="/shotstitch-support/images/icon.png" alt=""><span><b>スクショつなぎ</b><small>スクショを1枚につなぐ</small></span></a></li></ul><p class="copy">© ZakkiVillage</p></footer>
 </body>
 </html>
