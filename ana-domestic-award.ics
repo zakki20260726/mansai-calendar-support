@@ -1,0 +1,352 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZakkiVillage//Mansai Calendar ANA seasons//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANA国内線特典シーズン（非公式）
+X-WR-CALDESC:ANA日本国内線特典航空券のシーズン（非公式
+ ）。まんさいカレンダー（ZakkiVillage）がANAの公開情報
+ を写して作っています。予約の前に必ずANAの公式サイ
+ トでご確認ください。
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:ana-dom-2026-05-19-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260718
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2026-07-18-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260831
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2026-08-31-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20261201
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2026-12-01-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261224
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2026-12-24-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270107
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-01-07-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270301
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-03-01-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270312
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-03-12-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270401
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-04-01-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270428
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-04-28-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270511
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-05-11-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270716
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-07-16-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270823
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-08-23-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270917
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-09-17-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270921
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-09-21-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-09-23-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-09-27-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-10-01-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271124
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-11-24-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271201
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-12-01-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271228
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2027-12-28-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20280113
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2028-01-13-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280210
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2028-02-10-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280214
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2028-02-14-L@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280301
+SUMMARY:ANA L（ローシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2028-03-01-R@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280310
+SUMMARY:ANA R（レギュラーシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-dom-2028-03-10-H@zakkivillage.com
+DTSTAMP:20261222T114204Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280401
+SUMMARY:ANA H（ハイシーズン）
+DESCRIPTION:ANA日本国内線特典航空券のシーズン（非公式）
+ 。まんさいカレンダー（ZakkiVillage）がANAの公開情報を
+ 写して作っています。予約の前に必ずANAの公式サイト
+ でご確認ください。\nhttps://www.ana.co.jp/ja/jp/amc/reference/tuk
+ au/award/dom/usage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

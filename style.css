@@ -72,3 +72,5 @@ figure.shots figcaption{width:100%;color:var(--muted);font-size:.88rem}
 .note{color:var(--muted);font-size:.85rem}
 .vbar .vnav{display:flex;align-items:center;gap:8px}
 .vbar .vsep{color:var(--line)}
+
+.button{display:inline-block;padding:12px 20px;border-radius:10px;background:#3a6ea5;color:#fff;font-weight:600;text-decoration:none}
